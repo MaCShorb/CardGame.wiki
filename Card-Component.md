@@ -1,5 +1,3 @@
-Card Component has associated visual component, and functionality component.
-
 Visual Component:
 * Given card name, load sprite from resource folder and adjust it to fit sprite renderer
 
