@@ -9,7 +9,5 @@ Functionality Component:
 
 -- Function that's called when this card is played
 
-
-
 Main thing is distinguishing between card and entity: Card is in your hand. Entity is on the board. 
 
