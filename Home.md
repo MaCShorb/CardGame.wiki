@@ -1,6 +1,6 @@
 ### Core components for the Magic CCG Game:
 
-Card Component:
+[Card Component][Card Component]
 
 Player Component:
 
