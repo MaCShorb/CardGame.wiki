@@ -1,10 +1,12 @@
 Card Component has associated visual component, and functionality component.
 
-Visual Component: \n
+Visual Component:
+
 -- Given card name, load sprite from resource folder and adjust it to fit sprite renderer
 
 
-Functionality Component: \n
+Functionality Component:
+
 -- Function that's called when this card is played
 
 
