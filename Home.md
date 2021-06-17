@@ -1,6 +1,6 @@
 ### Core components for the Magic CCG Game:
 
-[Card Component][https://github.com/MaCShorb/CardGame/wiki/Card-Component]
+[Card Component](https://github.com/MaCShorb/CardGame/wiki/Card-Component)
 
 Player Component:
 
