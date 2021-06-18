@@ -1,4 +1,4 @@
-### Explanation for what's present so far:
+### Run-through of what's present so far:
 
 
 ### Core components for the Magic CCG Game:
